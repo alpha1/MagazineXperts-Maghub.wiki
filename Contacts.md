@@ -1,1 +1,1 @@
-Contact info will go here
+To See known issues, limitations and problems regarding Contacts [Click here](https://github.com/alpha1/MagazineXperts-Maghub/issues?utf8=%E2%9C%93&q=label%3AContacts%20)
