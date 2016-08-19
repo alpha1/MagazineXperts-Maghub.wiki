@@ -1,0 +1,1 @@
+- Companies being imported cannot have the same category and secondary category.  
