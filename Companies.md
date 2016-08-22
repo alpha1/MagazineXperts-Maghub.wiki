@@ -1,5 +1,13 @@
 To See known issues, limitations and problems regarding Companies[Click here](https://github.com/alpha1/MagazineXperts-Maghub/issues?utf8=%E2%9C%93&q=label%3ACompanies%
 
+|Field           | Exposed to the user | Description                                                                  |
+|----------------|---------------------|------------------------------------------------------------------------------|
+| Company Name   | YES                 |The company name, as it should appear on any marketing materials, invoices, etc. Plain English, no out of order words, or abbreviations in addition to the name                                        |
+|Publisher       |                     |                                                                              |
+|Website URL     |YES                  |                                                                              |
+|Company Type    |                     |Tells us what the company is and if they can place an order. Agency is special, and allows the use of agency contacts as the company contacts and on billing. Company types other than "Agency" and "Advertiser" are customer, and cannot be used as an agency.             |
+|Primary Category|YES                  |
+
 
 ## MagazineXperts Rules and Guidelines
 - Company Names should always be the full name, should rarely be an abbreviation (Only if the company is usually known as their abbreviation - IBM, 3DR, COINS), and must never contain an abbreviation, I.E. `Company (Comp)`  Store that information in the Company Name (Informal) field.
