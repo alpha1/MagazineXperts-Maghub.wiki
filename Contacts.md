@@ -8,11 +8,11 @@ To See known issues, limitations and problems regarding Contacts [Click here](ht
 |Last Name         |YES                  |                                                                              |
 |Email             |YES                  |                                                                              |
 |Title             |YES                  |                                                                              |
-|Primary Phone     |YES                  |Direct line, not mobile unless that's their only number.                      |
+|Primary Phone     |YES                  |Direct line, not mobile unless that's their only number. For companies imported, without a phone number, the default we used was (555) 867-5309                                                          |
 |Workphone         |Unknown              |Main office, or department number???                                          |
 |Alternative Phone |Unknown              |Mobile Phone                                                                  |
 |Contact Owner     |                     |                                                                              |
-|Prospect/Proxy Company Name|                     |                                                                              |
+|Prospect/Proxy Company Name|            |                                                                              |
 |Lead Status       |                     |                                                                              |
 |Lead Source       |                     |                                                                              |
 
