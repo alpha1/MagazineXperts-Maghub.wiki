@@ -15,7 +15,7 @@ To See known issues, limitations and problems regarding Companies [Click Here](h
 |--------------------|---------------------|--------------------------------------------------------------------------|
 |Year Founded        |NO                   |4 digit year the company was founded in                                   |
 |Number of Employees |NO                   |Select the range that best describes a company's number of employees. Maps to the subscription database directly.|
-|Company Phone       |NO                   |The Main phone number for a company. Useful to see if a contact's phone number is the company line, or a direct or mobile line. **Format:** `[+44](000)_000-0000_x_0000` ([ ] = options, _ = space)|
+|Company Phone       |NO                   |The Main phone number for a company. Useful to see if a contact's phone number is the company line, or a direct or mobile line. [Formatting Guidelines](https://github.com/alpha1/MagazineXperts-Maghub/wiki/Phone-Number-Formats)                                                                                     |
 
 ## MagazineXperts Rules and Guidelines
 - Company Names should always be the full name, should rarely be an abbreviation (Only if the company is usually known as their abbreviation - IBM, 3DR, COINS), and must never contain an abbreviation, I.E. `Company (Comp)`  Store that information in the Company Name (Informal) field.
