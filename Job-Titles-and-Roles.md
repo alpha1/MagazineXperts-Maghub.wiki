@@ -6,7 +6,7 @@
 #Job Titles
 Job titles will occasionally be exposed to the user, so we want to make sure we present them in a professional manor. 
 We may also use job titles to sort or filter mailings, so we want to standardize the input of job titles. Therefore, I propose the following rules:
-- Spell it out. Do not abbreviate, "VP", "V.P." "EVP", "SVP", "Exec VP", "Exec", "Acct", "MGR", "MKG",
+- Spell it out. Do not abbreviate, "VP", "V.P." "EVP", "SVP", "Exec VP", "Exec", "Acct", "MGR", "MKG", etc. Its easier to shorten, than to extrapolate data.
 - Do not hyphenate "Vice-President" or similar job titles
 - No Ampersands. 
 - "of" is preferred to commas. Okay: "VP, Marketing". Preferred: "Vice President of Marketing". or "Vice President Marketing" Commas can cause trouble when importing and exporting CSV files.
