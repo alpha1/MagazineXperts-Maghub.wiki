@@ -8,9 +8,9 @@ To See known issues, limitations and problems regarding Contacts [Click here](ht
 |Last Name         |YES                  |                                                                              |
 |Email             |YES                  |                                                                              |
 |Title             |YES                  | See [Titles and Roles](https://github.com/alpha1/MagazineXperts-Maghub/wiki/Job-Titles-and-Roles) for details                                                                           |
-|Primary Phone     |YES                  |Direct line, not mobile unless that's their only number. For companies imported, without a phone number, the default we used was (555) 867-5309                                                          |
-|Workphone         |Unknown              |Main office, or department number???                                          |
-|Alternative Phone |Unknown              |Mobile Phone                                                                  |
+|Primary Phone     |YES                  |Direct line, not mobile unless that's their only number. For companies imported, without a phone number, the default we used was (555) 867-5309. [Formatting Guidelines](https://github.com/alpha1/MagazineXperts-Maghub/wiki/Phone-Number-Formats)                                                         |
+|Workphone         |Unknown              |Main office, or department number??? [Formatting Guidelines](https://github.com/alpha1/MagazineXperts-Maghub/wiki/Phone-Number-Formats)                                             |
+|Alternative Phone |Unknown              |Mobile Phone [Formatting Guidelines](https://github.com/alpha1/MagazineXperts-Maghub/wiki/Phone-Number-Formats)                                                                                       |
 |Contact Owner     |                     |                                                                              |
 |Prospect/Proxy Company Name|            |                                                                              |
 |Lead Status       |                     |                                                                              |
@@ -22,7 +22,7 @@ To See known issues, limitations and problems regarding Contacts [Click here](ht
 |Field                   | Exposed to the user | Description                                                         |
 |------------------------|---------------------|---------------------------------------------------------------------|
 |First Name (Informal)   |NO                   |A place to indicate the contact's prefered name. **Note:** _Do not use this for pronunciation_ |
-|Brief Bio               |NO                     |About the person. Employment history, hobbies, family, awards, and recognition. **Note:** _Do not put call or product interest notes here!_                                              |
+|Brief Bio               |NO                   |About the person. Employment history, hobbies, family, awards, and recognition. **Note:** _Do not put call or product interest notes here!_                                              |
 |Description             |NO                   |**General** notes about their business related conversations, interests, etc. **Note:** _Only use this for timeless information, the results of a single call should be stored in **activity**_         |
 |Purchasing Power        |Comp List Only       |A place to indicate how much purchasing power the user has. Useful to identify the members of the food chain                                                                               |
 |Receive Marketing Emails|INDIRECTLY           |Should we send this user marketing emails? `(Yes | No )`. This is a work in process, aiming for general usage by Jan 2017                                                                        |
