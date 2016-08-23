@@ -14,7 +14,7 @@ To See known issues, limitations and problems regarding Contacts [Click here](ht
 |Contact Owner     |                     |                                                                              |
 |Prospect/Proxy Company Name|            |                                                                              |
 |Lead Status       |                     |                                                                              |
-|Lead Source       |                     |                                                                              |
+|Lead Source       |                     |**Note:** _It is unacceptable to leave out the year for trade shows and events_                                                                    |
 
 
 
