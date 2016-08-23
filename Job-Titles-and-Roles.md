@@ -15,3 +15,4 @@ We may also use job titles to sort or filter mailings, so we want to standardize
 - Multiple Job Titles: Some people have multiple job titles, they are the "Co-Founder and CEO". We should **never** use "and" to separate multiple job title, as some job titles have "and" in them (I.E. "Vice President of Sales and Marketing"). Either a slash (space / space), or semi colon (Co-Founder;CEO) should be used to separate multiple job titles.
 
 #Job Roles
+Job Role field will always be a choose on from a list. Choose the one that you believe, based off conversations and their job title, is the best fit for them. 
