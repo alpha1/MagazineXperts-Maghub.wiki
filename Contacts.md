@@ -7,7 +7,7 @@ To See known issues, limitations and problems regarding Contacts [Click here](ht
 |First Name        |YES                  |                                                                              |
 |Last Name         |YES                  |                                                                              |
 |Email             |YES                  |                                                                              |
-|Title             |YES                  |                                                                              |
+|Title             |YES                  | See [Titles and Roles](https://github.com/alpha1/MagazineXperts-Maghub/wiki/Job-Titles-and-Roles) for details                                                                           |
 |Primary Phone     |YES                  |Direct line, not mobile unless that's their only number. For companies imported, without a phone number, the default we used was (555) 867-5309                                                          |
 |Workphone         |Unknown              |Main office, or department number???                                          |
 |Alternative Phone |Unknown              |Mobile Phone                                                                  |
