@@ -12,5 +12,6 @@ We may also use job titles to sort or filter mailings, so we want to standardize
 - "of" is preferred to commas. Okay: "VP, Marketing". Preferred: "Vice President of Marketing". or "Vice President Marketing" Commas can cause trouble when importing and exporting CSV files.
 - you must never use all caps, or all lowercase. Use proper title case (small words do not have to be capitalized). Technically speaking, it is easy to uppercase or lowercase text, but difficult to do proper or title case. By storing this in title case, we can easily modify it, if we ever need it in another format.
 - you must **never** put relationships in the job title. Son of Owner, Brother of Owner, etc is absolutely unacceptable in a job title. That should be put in the _Brief Bio_ field.
+- Multiple Job Titles: Some people have multiple job titles, they are the "Co-Founder and CEO". We should **never** use "and" to separate multiple job title, as some job titles have "and" in them (I.E. "Vice President of Sales and Marketing"). Either a slash (space / space), or semi colon (Co-Founder;CEO) should be used to separate multiple job titles.
 
 #Job Roles
