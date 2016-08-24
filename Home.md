@@ -1,7 +1,7 @@
 Welcome to the MagazineXpertsMaghub wiki!
 
 
-##Convetions in this document
+##Conventions in this document
 **Note:** _This is a note_ - it is important, please pay **careful** attention to it. 
    
 Flow is indicated by `->`. Like the menu given in the next example, flow can indicate pages, or menu usage to get to a specific goal.  
