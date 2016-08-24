@@ -5,7 +5,9 @@ To See known issues, limitations and problems regarding Contacts [Click here](ht
 |Field             | Exposed to the user | Description                                                                  |
 |------------------|---------------------|------------------------------------------------------------------------------|
 |First Name        |YES                  |                                                                              |
+|Middle Name       |YES                  |                                                                              |
 |Last Name         |YES                  |                                                                              |
+|Suffix            |YES                  |                                                                              |
 |Email             |YES                  |The contact's email. If you don't you know the contact's email, the placeholder email is constructionexec @ magazinexpert's domain name. Avoid role based emails (support@, sales@, marketing@, etc). You can attempt to verify if an email address is valid, up to 100 times a day, for free with [Kickbox.io](https://kickbox.io/)  |
 |Title             |YES                  | See [Titles and Roles](https://github.com/alpha1/MagazineXperts-Maghub/wiki/Job-Titles-and-Roles) for details                                                                           |
 |Primary Phone     |YES                  |Direct line, not mobile unless that's their only number. For companies imported, without a phone number, the default we used was (555) 867-5309. [Formatting Guidelines](https://github.com/alpha1/MagazineXperts-Maghub/wiki/Phone-Number-Formats)                                                         |
