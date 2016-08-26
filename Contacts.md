@@ -23,7 +23,7 @@ To See known issues, limitations and problems regarding Contacts [Click here](ht
 ##Custom Fields ("Dynamic Attributes")
 |Field                   | Exposed to the user | Description                                                         |
 |------------------------|---------------------|---------------------------------------------------------------------|
-|First Name (Informal)   |NO                   |A place to indicate the contact's prefered name. **Note:** _Do not use this for pronunciation_ |
+|Name (Informal / Notes) |NO                   |A place to indicate the contact's prefered name, maiden name, pronunciation notes.                                                                                                 |
 |Brief Bio               |NO                   |About the person. Employment history, hobbies, family, awards, and recognition. **Note:** _Do not put call or product interest notes here!_                                              |
 |Description             |NO                   |**General** notes about their business related conversations, interests, etc. **Note:** _Only use this for timeless information, the results of a single call should be stored in **activity**_         |
 |Purchasing Power        |Comp List Only       |A place to indicate how much purchasing power the user has. Useful to identify the members of the food chain                                                                               |
