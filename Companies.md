@@ -1,5 +1,10 @@
 To See known issues, limitations and problems regarding Companies [Click Here](https://github.com/alpha1/MagazineXperts-Maghub/issues?utf8=%E2%9C%93&q=label%3ACompanies%)
 
+Currently there is no way to add a company without a contact. Starting with Release 4.1, a contact will be required to create a company. 
+Our recommendation is that to make the first name "Marketing" and the last name "Manager".
+
+
+
 #Companies'Field' Guide
 ##Build in Fields
 |Field           | Exposed to the user | Description                                                                  |
