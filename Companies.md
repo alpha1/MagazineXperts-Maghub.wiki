@@ -4,6 +4,7 @@ Currently there is no way to add a company without a contact. Starting with Rele
 Our recommendation is that to make the first name "Marketing" and the last name "Manager".
 
 
+- Do not use app caps on any field, unless that is how the company name is normally written in all caps.
 
 #Companies'Field' Guide
 ##Build in Fields
