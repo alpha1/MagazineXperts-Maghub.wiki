@@ -8,7 +8,6 @@ Our recommendation is that to make the first name "Marketing" and the last name 
 - Company names should never be out of order, such as "Creative Group, The". Why? Because this is how the company name will show up when used in email marketing.  
 - Do not use app caps on any field, unless that is how the company name is normally written in all caps. 
 
-
 #Companies'Field' Guide
 ##Build in Fields
 |Field           | Exposed to the user | Description                                                                  |
