@@ -1,5 +1,7 @@
 To See known issues, limitations and problems regarding Contacts [Click here](https://github.com/alpha1/MagazineXperts-Maghub/issues?utf8=%E2%9C%93&q=label%3AContacts%20)
 
+- Do not use app caps on any field, unless that is how the company name is normally written in all caps.
+
 #Contacts 'Field' Guide
 ##Build in Fields
 |Field             | Exposed to the user | Description                                                                  |
