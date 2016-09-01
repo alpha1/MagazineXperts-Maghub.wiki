@@ -4,8 +4,54 @@ Orders can be created a few ways:
 2. From any tab on a company page, use the "Preform an action" menu and look under the "Create a new" subgroupand click "Order"  
 3. On a company's page, visit the "Pending Orders" tab. Click the link in the upper right half corner (Below the main menu) that says "Add New Order"  
 
+##Step 1: Order Setup
+###
+##Step 2: Line Items
+###Ad Sales
+####New Ad Item
+#####Print Rate Cards
+#####Digital Rate Cards
 
+_Ad Details_ fields
 
+|Field                      |Description                                                                                |
+|---------------------------|-------------------------------------------------------------------------------------------|
+|Display Group              ||
+|Category (SIC)*            ||
+|Size                       ||
+|Placement Notes (Internal) ||
+|Units                      ||
+|Digital Unit Price         ||
+|Maximum Digital Spent      ||
+|Enforce Maximum spend      ||
+|Start run date             ||
+|End Run Date               ||
+
+_Pricing_ fields
+
+|Field                      |Description                                                                                |
+|---------------------------|-------------------------------------------------------------------------------------------|
+|Frequency                  ||
+|Discount                   ||
+|Discount %                 ||
+|Barter/Trade               ||
+|Net Due                    ||
+|Taxes                      ||
+|Tax Rate %                 ||
+|Total Due                  ||
+|Notes                      ||
+
+_Issue Selection_ fields
+
+|Field                      |Description                                                                                |
+|---------------------------|-------------------------------------------------------------------------------------------|
+|Market (Unnamed Dropdown)  ||
+|Issues (Checkboxes)        ||
+
+####Ad Package
+####Order Level Discount
+###Service Sales
+##Step 3: Order Final Review
 
 ##FAQ
 ######Q: How do I sell to an agency?   
