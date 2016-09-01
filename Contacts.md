@@ -30,3 +30,17 @@ To See known issues, limitations and problems regarding Contacts [Click here](ht
 |Description             |NO                   |**General** notes about their business related conversations, interests, etc. **Note:** _Only use this for timeless information, the results of a single call should be stored in **activity**_         |
 |Purchasing Power        |Comp List Only       |A place to indicate how much purchasing power the user has. Useful to identify the members of the food chain                                                                               |
 |Receive Marketing Emails|INDIRECTLY           |Should we send this user marketing emails? `(Yes | No )`. This is a work in process, aiming for general usage by Jan 2017                                                                        |
+
+##FAQ
+Q: How do I delete a contact who is no longer at a company?  
+A: Contacts cannot be deleted, but they can be deactivated. Deactivating contacts removes them from search and the contact list on the account, but leaves them accessible by direct link, or by checking the "INCLUDE INACTIVE CONTACTS IN RESULTS" option when searching contacts (Not available in Global Search).
+  
+Q: Can I replace one contact's information with another's contact?  
+A: You must never replace a contact. This does a lot of harm including:
+1) Associating all the activity with the new person
+2) The Maghub ID (Which is exported to things like Email Marketing), and Subscriptions, is now associated with the new contact. 
+3) Information shown to the client in the client center is now associated with the new user. This could be tickets, responses, signed ordered, etc.
+4) It's too easy to miss a field, leaving inaccurate information on the record.
+
+Q: What happens to activity when I deactivate a contact?  
+A: Absolutely nothing. The activity is left alone on the contact (which can see be searched and accessed), and continues to show up on the company's activity tab.
