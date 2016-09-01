@@ -16,7 +16,7 @@ _Ad Details_ fields
 
 |Field                      |Description                                                                                |
 |---------------------------|-------------------------------------------------------------------------------------------|
-|Display Group              ||
+|Display Group              |Groups items together on the Contract. Useful for sales in multiple newsletters, or grouping by issue |
 |Category (SIC)*            ||
 |Size                       ||
 |Placement Notes (Internal) ||
