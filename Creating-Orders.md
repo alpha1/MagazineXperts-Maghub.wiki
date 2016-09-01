@@ -1,15 +1,15 @@
 ##How do I create an order?
-Orders can be created a few ways:
-1. In the main menu, go to sales -> create order
-2. From any tab on a company page, use the "Preform an action" menu and look under the "Create a new" subgroupand click "Order"
-3. On a company's page, visit the "Pending Orders" tab. Click the link in the upper right half corner (Below the main menu) that says "Add New Order"
+Orders can be created a few ways:  
+1. In the main menu, go to sales -> create order  
+2. From any tab on a company page, use the "Preform an action" menu and look under the "Create a new" subgroupand click "Order"  
+3. On a company's page, visit the "Pending Orders" tab. Click the link in the upper right half corner (Below the main menu) that says "Add New Order"  
 
 
 
 
 ##FAQ
 ######Q: How do I sell to an agency?   
-A: Orders placed by an agency are done through the company. Use the instructions
+A: Orders placed by an agency are done through the company. Use the instructions [here](https://github.com/alpha1/MagazineXperts-Maghub/wiki/Creating-Orders#how-do-i-create-an-order), to create an order. Use the Agency field on Step 1 (Order Setup) to add the agency to the order, and then you will be able to use any agency contacts for billing, artwork, or primary contact for correspondence. Proceed like a normal order. If there are multiple templates, there may be templates that includes agency fields, and others that do not.
 
 
 ######Q: How do I add Line Item Notes or Product Notes?  
